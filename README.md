@@ -8,5 +8,7 @@ To download and convert the class directly, run ./downloader.sh and enter your c
 
 # Requirements
 curl
+
 ffmpeg
+
 7z
